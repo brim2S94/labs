@@ -1,0 +1,125 @@
+.title {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.title::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../images/фон\ для\ тайтла.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+
+    mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+}
+
+.title .container {
+    position: relative;
+    z-index: 2;
+    margin-top: 75px;
+}
+
+.title__container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 700px;
+    margin-top: 20px;
+}
+
+.contact__block {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.contact__block h3 {
+    font-family: "Nunito-Bold";
+    font-size: 20px;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+    object-fit: contain;
+}
+
+.feedback {
+    width: 100%;
+    max-width: 600px;
+    margin: 40px 0;
+    margin-bottom: 150px;
+}
+
+.feedback form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.feedback input:not([type="submit"]),
+.feedback textarea {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 10px;
+    border: 2px solid #d8c9b9;
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, 0.65);
+
+    font-family: "Nunito-Regular";
+    font-size: 14px;
+    color: #30201c;
+
+    outline: none;
+    transition:
+        border-color 0.2s,
+        background 0.2s;
+}
+
+.feedback textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.feedback input:focus,
+.feedback textarea:focus {
+    border-color: var(--red-ascent-color);
+    background: rgba(255, 255, 255);
+}
+
+.feedback input::placeholder,
+.feedback textarea::placeholder {
+    color: #786d65;
+}
+
+.feedback input[type="submit"] {
+    align-self: flex-start;
+
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+
+    background: #94251f;
+    color: #fff;
+
+    font-family: "Nunito-Bold";
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: transform 0.2s ease 0.1s;
+}
+
+.feedback input[type="submit"]:hover {
+    background-color: var(--red-ascent-color);
+    transform: scale(1.04);
+}

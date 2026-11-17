@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Самей</title>
+        <link href="../styles/reset.css" rel="stylesheet" />
+        <link href="../styles/style.css" rel="stylesheet" />
+        <link href="../styles/fonts.css" rel="stylesheet" />
+        <link href="../styles/header.css" rel="stylesheet" />
+        <link href="../styles/footer.css" rel="stylesheet" />
+        <link href="../styles/contact-page.css" rel="stylesheet" />
+        <link href="../styles/variables.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div class="page-wrapper">
+            <header>
+                <div class="header">
+                    <div class="logo">
+                        <a href="./main.html">
+                            <img
+                                class="logo"
+                                src="../images/icons/Логотип кофейни «Самей».png"
+                                alt="logo"
+                            />
+                        </a>
+                    </div>
+                </div>
+                <div class="header-menu">
+                    <div class="container">
+                        <ul class="header-menu__block">
+                            <li><a class="header-menu__link" href="./main.html">Главная</a></li>
+                            <li>
+                                <a class="header-menu__link" href="./about.html">О нас</a>
+                            </li>
+                            <li><a class="header-menu__link" href="./menu.html">Меню</a></li>
+                            <li>
+                                <a class="header-menu__link" href="./fun.html">Развлечения</a>
+                            </li>
+                            <li>
+                                <a class="header-menu__link" href="./galerry.html">Галерея</a>
+                            </li>
+                            <li>
+                                <a class="header-menu__link" href="./contacts.html">Контакты</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+            <main>
+                <div class="title">
+                    <div class="container">
+                        <h2>Контакты</h2>
+                        <div class="title__container">
+                            <div class="contact__block">
+                                <img
+                                    src="../images/icons/карта иконка.png"
+                                    alt="адрес"
+                                    class="icon"
+                                />
+                                <div class="contact__block-text">
+                                    <h3>Адрес</h3>
+                                    <p>г. Воронеж, ул. Плехановская, 18</p>
+                                </div>
+                            </div>
+                            <div class="contact__block">
+                                <img
+                                    src="../images/icons/часы иконка.png"
+                                    alt="часы работы"
+                                    class="icon"
+                                />
+                                <div class="contact__block-text">
+                                    <h3>Режим работы</h3>
+                                    <p>Пн–Вс: 10:00 – 23:00</p>
+                                </div>
+                            </div>
+                            <div class="contact__block">
+                                <img
+                                    src="../images/icons/телефон иконка.png"
+                                    alt="телефон"
+                                    class="icon"
+                                />
+                                <div class="contact__block-text">
+                                    <h3>Телефон</h3>
+                                    <p>+7 (473) 123-45-67</p>
+                                </div>
+                            </div>
+                            <div class="contact__block">
+                                <img
+                                    src="../images/icons/почта иконка.png"
+                                    alt="почта"
+                                    class="icon"
+                                />
+                                <div class="contact__block-text">
+                                    <h3>E-mail</h3>
+                                    <p>samei@cafe.ru</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="feedback">
+                        <h2 style="margin-bottom: 30px">Обратная связь</h2>
+
+                        <!-- Объединяет поля для отправки пользовательских данных. -->
+                        <form action="/send-message.php" method="post">
+                            <!-- Создаёт однострочное поле ввода; type задаёт формат данных. -->
+                            <input type="text" name="name" placeholder="Ваше имя" required />
+
+                            <input type="email" name="email" placeholder="E-mail" required />
+
+                            <!-- Создаёт многострочное поле для ввода сообщения. -->
+                            <textarea
+                                name="message"
+                                rows="4"
+                                placeholder="Сообщение"
+                                required
+                            ></textarea>
+
+                            <input type="submit" value="Отправить" />
+                        </form>
+                    </div>
+                </div>
+            </main>
+
+            <footer>
+                <div class="container">
+                    <div class="footer__container">
+                        <p>© 2026 Кафе «Самей». Все права защищены</p>
+                        <div class="footer-link__block">
+                            <a href="https://t.me/" class="link-icon"
+                                ><img
+                                    src="../images/icons/telegram-svgrepo-com.svg"
+                                    alt="telegram-icon"
+                            /></a>
+                            <a href="https://vk.com/" class="link-icon"
+                                ><img src="../images/icons/vk-svgrepo-com (1).svg" alt="vk-icon"
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

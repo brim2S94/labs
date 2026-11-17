@@ -1,0 +1,45 @@
+footer {
+    background-image:
+        linear-gradient(rgba(34, 4, 4, 0.8), rgba(22, 13, 10, 0.644)),
+        url("../images/leather_texture392.jpg");
+    background-size: cover;
+    background-position: center 30%;
+    box-shadow:
+        0 10px 12px rgba(22, 10, 10, 0.3),
+        0 2px 3px rgba(0, 0, 0, 0.3);
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: var(--main-color);
+    padding: 13px;
+    flex-shrink: 0;
+}
+
+.footer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__container p {
+    position: relative;
+    margin: 0;
+    font-family: "Nunito-Regular";
+    color: var(--white-color);
+}
+
+.footer-link__block {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.link-icon {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+.link-icon:hover {
+    opacity: 0.7;
+}

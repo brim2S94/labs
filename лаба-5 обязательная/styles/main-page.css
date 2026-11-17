@@ -1,0 +1,119 @@
+.title {
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.title::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../images/Ночная японская усадьба в цвету сакуры.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+
+    mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+}
+
+.title .container {
+    position: relative;
+    z-index: 1;
+}
+
+.title__content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+.title-text {
+    font-size: 70px;
+    color: var(--white-color);
+    margin: 0;
+    max-width: 300px;
+    font-family: "Redaction10";
+}
+.title__content p {
+    color: var(--white-color);
+    font-size: 20px;
+    margin: 0;
+    text-align: start;
+    max-width: 300px;
+}
+
+.title__buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.title__button {
+    box-sizing: border-box;
+    width: 200px;
+    border-radius: 7.5px;
+    padding: 15px;
+    font-family: "Nunito-Bold";
+    letter-spacing: 2px;
+    font-size: 17px;
+    text-align: center;
+}
+
+.title__button.menu {
+    background-color: var(--red-ascent-color);
+    transition: transform 0.2s ease 0.1s;
+    color: var(--white-color);
+}
+
+.title__button.book {
+    background-color: var(--white-color);
+    transition: transform 0.2s ease 0.1s;
+}
+
+.title__button.menu:hover {
+    background-color: rgb(112, 27, 27);
+    transform: scale(1.04);
+}
+
+.title__button.book:hover {
+    background-color: rgb(212, 211, 201);
+    transform: scale(1.04);
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 75px;
+    margin-bottom: 200px;
+}
+
+.about__block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 45px;
+}
+
+.icon {
+    width: 130px;
+    height: 110px;
+    margin-bottom: 20px;
+}
+
+.about__block h3 {
+    font-family: "Nunito-Bold";
+    font-size: 25px;
+}
+
+.about__block p {
+    font-family: "Nunito-Regular";
+    font-size: 20px;
+}

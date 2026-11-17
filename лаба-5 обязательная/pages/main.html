@@ -1,0 +1,122 @@
+<!doctype html>
+<!-- Корневой элемент документа; атрибут lang задаёт язык содержимого. -->
+<html lang="ru">
+    <!-- Содержит настройки документа и подключения ресурсов, не отображаемые как основной контент. -->
+    <head>
+        <!-- Передаёт браузеру метаданные, например кодировку или параметры отображения. -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Задаёт название страницы во вкладке браузера. -->
+        <title>Самей</title>
+        <!-- Подключает внешний CSS-файл со стилями страницы. -->
+        <link href="../styles/reset.css" rel="stylesheet" />
+        <link href="../styles/style.css" rel="stylesheet" />
+        <link href="../styles/fonts.css" rel="stylesheet" />
+        <link href="../styles/header.css" rel="stylesheet" />
+        <link href="../styles/footer.css" rel="stylesheet" />
+        <link href="../styles/main-page.css" rel="stylesheet" />
+        <link href="../styles/variables.css" rel="stylesheet" />
+    </head>
+    <!-- Содержит всё видимое содержимое страницы. -->
+    <body>
+        <!-- Группирует элементы для структуры и оформления блоков. -->
+        <div class="page-wrapper">
+            <!-- Обозначает верхнюю часть сайта с логотипом и навигацией. -->
+            <header>
+                <div class="header">
+                    <div class="logo">
+                        <!-- Создаёт ссылку для перехода на другую страницу или ресурс. -->
+                        <a href="./main.html">
+                            <!-- Показывает изображение; alt содержит его текстовое описание. -->
+                            <img
+                                class="logo"
+                                src="../images/icons/Логотип кофейни «Самей».png"
+                                alt="logo"
+                            />
+                        </a>
+                    </div>
+                </div>
+                <div class="header-menu">
+                    <div class="container">
+                        <!-- Объединяет пункты маркированного списка. -->
+                        <ul class="header-menu__block">
+                            <!-- Представляет отдельный пункт списка. -->
+                            <li><a class="header-menu__link" href="./main.html">Главная</a></li>
+                            <li>
+                                <a class="header-menu__link" href="./about.html">О нас</a>
+                            </li>
+                            <li><a class="header-menu__link" href="./menu.html">Меню</a></li>
+                            <li>
+                                <a class="header-menu__link" href="./fun.html">Развлечения</a>
+                            </li>
+                            <li>
+                                <a class="header-menu__link" href="./galerry.html">Галерея</a>
+                            </li>
+                            <li>
+                                <a class="header-menu__link" href="./contacts.html">Контакты</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+            <!-- Обозначает основное уникальное содержимое страницы. -->
+            <main>
+                <div class="title">
+                    <div class="container">
+                        <div class="title__content">
+                            <!-- Главный заголовок страницы. -->
+                            <h1 class="title-text">Кофейня «Самей»</h1>
+                            <!-- Оформляет отдельный абзац текста. -->
+                            <p>Атсомсфера Японии в самом сердце города</p>
+                            <div class="title__buttons">
+                                <a href="./menu.html" class="title__button menu"> Наше меню </a>
+                                <a href="./contacts.html" class="title__button book">
+                                    Забронировать
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="about">
+                        <div class="about__block">
+                            <img src="../images/icons/Слой 7.png" alt="icon" class="icon" />
+                            <!-- Заголовок третьего уровня для подраздела или карточки. -->
+                            <h3>Японская кухня</h3>
+                            <p>Суши, удон, рамен и не только</p>
+                        </div>
+                        <div class="about__block">
+                            <img src="../images/icons/Слой 5.png" alt="icon" class="icon" />
+                            <h3>Уютная атмосфера</h3>
+                            <p>Традиционный интерьер</p>
+                        </div>
+                        <div class="about__block">
+                            <img src="../images/icons/Слой 6.png" alt="icon" class="icon" />
+                            <h3>Развлечения</h3>
+                            <p>Тематические вечера и мастер-классы</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Обозначает нижнюю часть сайта с дополнительной информацией и ссылками. -->
+            <footer>
+                <div class="container">
+                    <div class="footer__container">
+                        <p>© 2026 Кафе «Самей». Все права защищены</p>
+                        <div class="footer-link__block">
+                            <a href="https://t.me/" class="link-icon"
+                                ><img
+                                    src="../images/icons/telegram-svgrepo-com.svg"
+                                    alt="telegram-icon"
+                            /></a>
+                            <a href="https://vk.com/" class="link-icon"
+                                ><img src="../images/icons/vk-svgrepo-com (1).svg" alt="vk-icon"
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,61 @@
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../images/header-image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow:
+        0 10px 12px rgba(22, 10, 10, 0.3),
+        0 2px 3px rgba(0, 0, 0, 0.3);
+}
+
+.header-menu {
+    background-color: var(--main-color);
+    background-image:
+        linear-gradient(rgba(34, 4, 4, 0.8), rgba(22, 13, 10, 0.644)),
+        url("../images/leather_texture392.jpg");
+    background-size: cover;
+    background-position: center 30%;
+    font-family: "Nunito-Bold";
+    display: block;
+}
+
+.header-menu__block {
+    align-items: stretch;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    color: var(--white-color);
+}
+
+.header-menu__link {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 7.5px;
+    background-image: linear-gradient(to top, rgba(3, 1, 1, 0), rgba(58, 40, 40, 0));
+
+    transition:
+        box-shadow 0.5s ease 0.1s,
+        background-image 0.5s ease,
+        font-size 0.7s ease;
+}
+
+.header-menu__link:hover {
+    background-image: linear-gradient(to top, rgba(34, 4, 4, 0.6), rgba(145, 124, 124, 0.5));
+    box-shadow:
+        12px 0 15px rgba(22, 10, 10, 0.4),
+        -12px 0 15px rgba(22, 10, 10, 0.4);
+    font-size: 17px;
+}
+
+.logo {
+    width: 300px;
+    height: 100px;
+}

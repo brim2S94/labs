@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&family=Rubik+Broken+Fax&display=swap"
+            rel="stylesheet"
+        />
+        <title>Моя первая страница</title>
+    </head>
+
+    <body>
+        <header class="container">
+            <h1>Обо мне</h1>
+            <a href="./projects.html">Перейти к проектам </a>
+        </header>
+
+        <div class="container" style="width: 50%; margin: 50px; padding: 30px">
+            <p>
+                Меня зовут Пётр, и я начинающий веб-разработчик. Мне нравится изучать HTML, CSS и
+                JavaScript.
+            </p>
+        </div>
+
+        <div class="container" style="margin: 50px; padding: 30px">
+            <h2>Мои интересы</h2>
+
+            <ul>
+                <li>Чтение книг</li>
+
+                <li>Программирование</li>
+
+                <li>Рисование</li>
+            </ul>
+            <img
+                src="images/0225ec8964cb3249b9a7dbf677373d7b.jpg"
+                alt="Фотография Пети"
+                width="200"
+            />
+        </div>
+
+        <footer class="container">
+            <h2 style="margin-bottom: 30px">Связаться со мной</h2>
+
+            <form action="/send-message.php" method="post">
+                <label>Имя: <input type="text" name="name" required /></label><br />
+
+                <label>Email: <input type="email" name="email" required /></label><br />
+
+                <label>Сообщение: <textarea name="message" rows="5"></textarea></label><br />
+
+                <input type="submit" value="Отправить" />
+            </form>
+        </footer>
+    </body>
+</html>

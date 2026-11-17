@@ -1,0 +1,47 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+h2 {
+    font-family: "Gabriela-Regular";
+    color: black;
+    font-size: 50px;
+}
+
+p {
+    font-family: "Nunito-Regular";
+    color: black;
+}
+
+main {
+    flex: 1;
+}
+
+body {
+    position: relative;
+    background-image: url("../images/body-image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+strong {
+    font-family: "Nunito-Bold";
+}
