@@ -15,11 +15,13 @@
     </head>
 
     <body>
+        <!-- Шапка страницы и ссылка на список проектов. -->
         <header class="container">
             <h1>Обо мне</h1>
             <a href="./projects.html">Перейти к проектам </a>
         </header>
 
+        <!-- Краткая информация обо мне. -->
         <div class="container" style="width: 50%; margin: 50px; padding: 30px">
             <p>
                 Меня зовут Пётр, и я начинающий веб-разработчик. Мне нравится изучать HTML, CSS и
@@ -27,6 +29,7 @@
             </p>
         </div>
 
+        <!-- Интересы и фотография. -->
         <div class="container" style="margin: 50px; padding: 30px">
             <h2>Мои интересы</h2>
 
@@ -44,6 +47,7 @@
             />
         </div>
 
+        <!-- Кнопка подгружает дополнительные элементы в список ниже. -->
         <button
             hx-get="./fragments/more-items.html"
             hx-target="#items"
@@ -56,6 +60,7 @@
         <div class="spinner" style="display: none">Загрузка...</div>
         <ul id="items"></ul>
 
+        <!-- Форма добавления комментария и список комментариев. -->
         <section class="comments container">
             <h2>Комментарии</h2>
             <form
@@ -71,6 +76,7 @@
             <div id="comments"></div>
         </section>
 
+        <!-- Поиск загружает найденные результаты в блок #results. -->
         <section class="search-panel container">
             <h2>Поиск</h2>
             <input
@@ -87,6 +93,35 @@
             <div id="results"></div>
         </section>
 
+        <!-- Чат: отправка сообщений и подгрузка истории через htmx. -->
+        <section class="chat-panel container">
+            <h2>Чат</h2>
+            <div id="chat-messages" class="chat messages"></div>
+            <form
+                class="chat-form"
+                hx-post="/fragments/new-message.html"
+                hx-target="#chat-messages"
+                hx-swap="afterbegin"
+                hx-indicator="#send-indicator"
+            >
+                <input type="text" name="message" placeholder="Введите сообщение..." required />
+                <button type="submit">Отправить</button>
+                <span id="send-indicator" class="indicator" style="display: none">Отправка...</span>
+            </form>
+            <div class="chat-history-control">
+                <button
+                    hx-get="/fragments/history.html"
+                    hx-target="#chat-messages"
+                    hx-swap="beforeend"
+                    hx-indicator="#load-indicator"
+                >
+                    Загрузить историю
+                </button>
+                <span id="load-indicator" class="indicator" style="display: none">Загрузка...</span>
+            </div>
+        </section>
+
+        <!-- Контактная форма внизу страницы. -->
         <footer class="container">
             <h2 style="margin-bottom: 30px">Связаться со мной</h2>
 

@@ -1,6 +1,8 @@
+/* Учитываем рамки и отступы внутри заданных размеров элементов. */
 * {
     box-sizing: border-box;
 }
+/* Общий фон, шрифт и вертикальное расположение содержимого. */
 body {
     display: flex;
     flex-direction: column;
@@ -29,6 +31,19 @@ li {
     padding-top: 20px;
     padding-bottom: 20px;
 }
+/* Общая карточка для основных блоков страницы. */
+.container {
+    position: relative;
+    color: rgba(52, 235, 15, 0.623);
+    text-shadow: 2px 2px 6px rgb(20, 255, 59);
+    text-align: center;
+    background: rgba(19, 22, 26, 0.45);
+    border: 2px solid rgba(20, 255, 59, 0.35);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Положение и отступы шапки. */
 header {
     position: relative;
     width: 100%;
@@ -40,16 +55,7 @@ header {
     margin-top: 0 !important;
 }
 
-.container {
-    position: relative;
-    color: rgba(52, 235, 15, 0.623);
-    text-shadow: 2px 2px 6px rgb(20, 255, 59);
-    text-align: center;
-    background: rgba(19, 22, 26, 0.45);
-    border: 2px solid rgba(20, 255, 59, 0.35);
-    border-radius: 15px;
-    overflow: hidden;
-}
+/* Ссылка в шапке оформлена как неоновая кнопка. */
 header a {
     position: absolute;
     right: 50px;
@@ -68,6 +74,7 @@ header a:hover {
     box-shadow: 2px 2px 0px black;
     transform: translateY(-50%) translate(2px, 2px);
 }
+/* Контактная форма и её поля. */
 footer {
     position: relative;
     width: 100%;
@@ -141,6 +148,7 @@ footer input[type="submit"]:hover {
     transform: translate(2px, 2px);
 }
 
+/* Раскладка списка проектов на странице проектов. */
 .projects {
     display: flex;
     flex-direction: column;
@@ -159,6 +167,7 @@ footer input[type="submit"]:hover {
     margin-bottom: 30px;
 }
 
+/* Общий вид кнопок и эффект при наведении. */
 button {
     transform: translateY(-50%);
     padding: 12px 18px;
@@ -184,6 +193,7 @@ li {
     color: rgba(52, 235, 15, 0.623);
     text-shadow: 2px 2px 6px rgb(20, 255, 59);
 }
+/* Блок комментариев и форма добавления. */
 .comments {
     width: min(700px, calc(100% - 32px));
     margin: 40px auto;
@@ -225,31 +235,128 @@ li {
     display: grid;
     gap: 12px;
 }
+/* Панель поиска и область с результатами. */
 .search-panel {
     width: min(700px, calc(100% - 32px));
     margin: 24px auto 40px;
     padding: 28px;
 }
-.search-panel h2 { margin-top: 0; }
+.search-panel h2 {
+    margin-top: 0;
+}
 .search-input {
     width: 100%;
     padding: 14px;
     border: 3px solid rgb(20, 255, 59);
     border-radius: 4px;
-    background: rgba(0, 0, 0, .55);
+    background: rgba(0, 0, 0, 0.55);
     color: white;
-    font: 12px "Press Start 2P", system-ui;
+    font:
+        12px "Press Start 2P",
+        system-ui;
     outline: none;
 }
-.search-input::placeholder { color: rgba(52, 235, 15, .65); }
-.search-input:focus { box-shadow: 0 0 12px rgb(20, 255, 59); }
-#results { margin-top: 18px; text-align: left; color: rgba(52, 235, 15, .8); }
-#results ul { margin-top: 8px; }
-#results li { padding: 12px; border: 1px solid rgba(20, 255, 59, .35); background: rgba(0, 0, 0, .35); }
+.search-input::placeholder {
+    color: rgba(52, 235, 15, 0.65);
+}
+.search-input:focus {
+    box-shadow: 0 0 12px rgb(20, 255, 59);
+}
+#results {
+    margin-top: 18px;
+    text-align: left;
+    color: rgba(52, 235, 15, 0.8);
+}
+#results ul {
+    margin-top: 8px;
+}
+#results li {
+    padding: 12px;
+    border: 1px solid rgba(20, 255, 59, 0.35);
+    background: rgba(0, 0, 0, 0.35);
+}
 .comment {
     padding: 16px;
     text-align: left;
     background: rgba(0, 0, 0, 0.4);
     border: 1px solid rgba(20, 255, 59, 0.45);
     border-radius: 8px;
+}
+/* Панель чата, окно сообщений и поле отправки. */
+.chat-panel {
+    width: min(700px, calc(100% - 32px));
+    margin: 24px auto 40px;
+    padding: 28px;
+}
+.chat-panel h2 {
+    margin-top: 0;
+}
+.chat-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 180px;
+    max-height: 420px;
+    margin-bottom: 18px;
+    padding: 16px;
+    overflow-y: auto;
+    text-align: left;
+    color: rgba(52, 235, 15, 0.8);
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(20, 255, 59, 0.45);
+    border-radius: 8px;
+}
+.chat-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.chat-form input {
+    min-width: 0;
+    padding: 12px;
+    border: 2px solid rgb(20, 255, 59);
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    font:
+        12px "Press Start 2P",
+        system-ui;
+}
+.chat-form input::placeholder {
+    color: rgba(52, 235, 15, 0.65);
+}
+.chat-form input:focus {
+    outline: none;
+    box-shadow: 0 0 12px rgb(20, 255, 59);
+}
+.chat-form button,
+.chat-history-control button {
+    transform: none;
+    cursor: pointer;
+    font:
+        12px "Press Start 2P",
+        system-ui;
+}
+.chat-form button:hover,
+.chat-history-control button:hover {
+    transform: translate(2px, 2px);
+}
+.chat-history-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.chat-panel .indicator {
+    color: rgba(52, 235, 15, 0.8);
+    font-size: 12px;
+}
+@media (max-width: 560px) {
+    .chat-panel {
+        padding: 20px 16px;
+    }
+    .chat-form {
+        grid-template-columns: 1fr;
+    }
 }
