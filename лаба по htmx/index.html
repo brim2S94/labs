@@ -6,6 +6,7 @@
         <link rel="stylesheet" href="style.css" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
         <link
             href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&family=Rubik+Broken+Fax&display=swap"
             rel="stylesheet"
@@ -43,6 +44,49 @@
             />
         </div>
 
+        <button
+            hx-get="./fragments/more-items.html"
+            hx-target="#items"
+            hx-swap="beforeend"
+            hx-indicator=".spinner"
+        >
+            Загрузить ещё
+        </button>
+
+        <div class="spinner" style="display: none">Загрузка...</div>
+        <ul id="items"></ul>
+
+        <section class="comments container">
+            <h2>Комментарии</h2>
+            <form
+                class="comment-form"
+                hx-post="./fragments/new-comment.html"
+                hx-target="#comments"
+                hx-swap="afterbegin"
+            >
+                <input name="author" placeholder="Ваше имя" required />
+                <textarea name="text" placeholder="Ваш комментарий" required></textarea>
+                <button type="submit">Отправить</button>
+            </form>
+            <div id="comments"></div>
+        </section>
+
+        <section class="search-panel container">
+            <h2>Поиск</h2>
+            <input
+                class="search-input"
+                type="search"
+                name="q"
+                hx-get="/fragments/search-results.html"
+                hx-trigger="keyup changed delay:1000ms"
+                hx-target="#results"
+                autocomplete="off"
+                placeholder="Поиск..."
+            />
+
+            <div id="results"></div>
+        </section>
+
         <footer class="container">
             <h2 style="margin-bottom: 30px">Связаться со мной</h2>
 
@@ -56,5 +100,10 @@
                 <input type="submit" value="Отправить" />
             </form>
         </footer>
+        <script
+            src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js"
+            integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg"
+            crossorigin="anonymous"
+        ></script>
     </body>
 </html>

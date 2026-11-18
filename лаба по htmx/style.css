@@ -43,7 +43,7 @@ header {
 .container {
     position: relative;
     color: rgba(52, 235, 15, 0.623);
-    text-shadow: 2px 2px 4px rgb(20, 255, 59);
+    text-shadow: 2px 2px 6px rgb(20, 255, 59);
     text-align: center;
     background: rgba(19, 22, 26, 0.45);
     border: 2px solid rgba(20, 255, 59, 0.35);
@@ -157,4 +157,99 @@ footer input[type="submit"]:hover {
 }
 .projects h2 {
     margin-bottom: 30px;
+}
+
+button {
+    transform: translateY(-50%);
+    padding: 12px 18px;
+    color: rgb(20, 255, 59);
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.45);
+    border: 2px solid rgb(20, 255, 59);
+    box-shadow: 4px 4px 0px black;
+    font-family: "Press Start 2P", system-ui;
+}
+button:hover {
+    color: black;
+    background-color: rgb(20, 255, 59);
+    box-shadow: 2px 2px 0px black;
+    transform: translateY(-50%) translate(2px, 2px);
+}
+
+li {
+    color: rgba(52, 235, 15, 0.623);
+    text-shadow: 2px 2px 6px rgb(20, 255, 59);
+}
+.comment {
+    color: rgba(52, 235, 15, 0.623);
+    text-shadow: 2px 2px 6px rgb(20, 255, 59);
+}
+.comments {
+    width: min(700px, calc(100% - 32px));
+    margin: 40px auto;
+    padding: 28px;
+}
+.comment-form {
+    display: grid;
+    gap: 12px;
+    max-width: 520px;
+    margin: 0 auto 24px;
+}
+.comment-form input,
+.comment-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid rgb(20, 255, 59);
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    font:
+        12px "Press Start 2P",
+        system-ui;
+    line-height: 1.7;
+}
+.comment-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+.comment-form button {
+    transform: none;
+    cursor: pointer;
+    font:
+        12px "Press Start 2P",
+        system-ui;
+}
+.comment-form button:hover {
+    transform: translate(2px, 2px);
+}
+#comments {
+    display: grid;
+    gap: 12px;
+}
+.search-panel {
+    width: min(700px, calc(100% - 32px));
+    margin: 24px auto 40px;
+    padding: 28px;
+}
+.search-panel h2 { margin-top: 0; }
+.search-input {
+    width: 100%;
+    padding: 14px;
+    border: 3px solid rgb(20, 255, 59);
+    border-radius: 4px;
+    background: rgba(0, 0, 0, .55);
+    color: white;
+    font: 12px "Press Start 2P", system-ui;
+    outline: none;
+}
+.search-input::placeholder { color: rgba(52, 235, 15, .65); }
+.search-input:focus { box-shadow: 0 0 12px rgb(20, 255, 59); }
+#results { margin-top: 18px; text-align: left; color: rgba(52, 235, 15, .8); }
+#results ul { margin-top: 8px; }
+#results li { padding: 12px; border: 1px solid rgba(20, 255, 59, .35); background: rgba(0, 0, 0, .35); }
+.comment {
+    padding: 16px;
+    text-align: left;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(20, 255, 59, 0.45);
+    border-radius: 8px;
 }
