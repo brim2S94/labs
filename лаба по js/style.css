@@ -1,0 +1,361 @@
+/* Включаем предсказуемый расчёт размеров элементов. */
+* {
+    box-sizing: border-box;
+}
+/* Общий фон, выравнивание и типографика страницы. */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(103, 57, 146);
+    background-image: url("./images/291fd87b-1f81-485d-b3e1-d0845e4fcbe5.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: "Press Start 2P", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    color: rgb(20, 255, 59);
+    text-shadow: 2px 2px 4px rgb(128, 255, 149);
+}
+/* Скругляем углы изображений. */
+img {
+    border-radius: 5px;
+}
+h1,
+h2 {
+    text-shadow: 2px 2px 4px rgb(20, 255, 59);
+}
+/* Верхняя панель страницы. */
+header {
+    position: relative;
+    width: 100%;
+    padding: 30px 50px;
+    box-sizing: border-box;
+    text-align: center;
+    margin-bottom: 50px;
+    border-radius: 0 0 15px 15px !important;
+}
+
+/* Полупрозрачная карточка с декоративным эффектом. */
+.container {
+    position: relative;
+
+    background: rgba(19, 22, 26, 0.45);
+
+    border: 2px solid rgba(20, 255, 59, 0.35);
+    border-radius: 15px;
+
+    box-shadow:
+        inset 0 0 30px rgba(20, 255, 59, 0.12),
+        inset 0 0 80px rgba(0, 0, 0, 0.35),
+        0 0 20px rgba(0, 0, 0, 0.5);
+
+    backdrop-filter: blur(2px);
+
+    overflow: hidden;
+}
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.15),
+        transparent 35%,
+        transparent 70%,
+        rgba(20, 255, 59, 0.05)
+    );
+
+    pointer-events: none;
+}
+.container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.025) 0px,
+        rgba(255, 255, 255, 0.025) 1px,
+        transparent 1px,
+        transparent 4px
+    );
+
+    pointer-events: none;
+}
+header h1 {
+    margin: 0;
+}
+
+/* Размер стрелки в ссылке навигации. */
+.nav_arr {
+    width: 20px;
+    height: 20px;
+}
+
+.link__container {
+    display: flex;
+}
+
+/* Ссылка в заголовке и её состояние при наведении. */
+header a {
+    position: absolute;
+    right: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    padding: 12px 18px;
+
+    color: rgb(20, 255, 59);
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.45);
+
+    border: 2px solid rgb(20, 255, 59);
+    box-shadow: 4px 4px 0px black;
+
+    transition: 0.15s;
+}
+header a:hover {
+    color: black;
+    background-color: rgb(20, 255, 59);
+    box-shadow: 2px 2px 0px black;
+    transform: translateY(-50%) translate(2px, 2px);
+}
+
+/* Блок описания и блок интересов. */
+.desc__container {
+    width: 50%;
+    text-align: center;
+    margin: 50px;
+    padding: 30px;
+}
+.hobbies__container {
+    text-align: center;
+    margin: 50px;
+    padding: 30px;
+    background-color: rgba(19, 22, 26, 0.363);
+}
+.hobbies__container li {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/* Нижняя часть страницы с формой связи. */
+footer {
+    position: relative;
+    width: 100%;
+    padding: 30px 50px;
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 15px 15px 0 0 !important;
+}
+
+footer h2 {
+    margin-bottom: 30px;
+}
+
+/* Расположение элементов формы и оформление полей. */
+footer form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer form label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 500px;
+    gap: 15px;
+}
+
+footer input[type="text"],
+footer input[type="email"],
+footer textarea {
+    width: 300px;
+    box-sizing: border-box;
+
+    padding: 10px;
+    border: 3px solid rgb(20, 255, 59);
+    background-color: rgba(0, 0, 0, 0.5);
+
+    color: white;
+    font-family: "Press Start 2P", system-ui;
+    font-size: 12px;
+
+    outline: none;
+}
+
+footer textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+footer input[type="text"]:focus,
+footer input[type="email"]:focus,
+footer textarea:focus {
+    box-shadow: 0 0 10px rgb(20, 255, 59);
+}
+
+footer input[type="submit"] {
+    padding: 12px 18px;
+
+    color: rgb(20, 255, 59);
+    background-color: rgba(0, 0, 0, 0.45);
+
+    border: 2px solid rgb(20, 255, 59);
+    box-shadow: 4px 4px 0px black;
+
+    font-family: "Press Start 2P", system-ui;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+footer input[type="submit"]:hover {
+    color: black;
+    background-color: rgb(20, 255, 59);
+    box-shadow: 2px 2px 0px black;
+
+    transform: translate(2px, 2px);
+}
+
+/* Список карточек проектов. */
+.projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.projects li {
+    margin-bottom: 50px;
+    width: 600px;
+    padding: 30px 50px;
+}
+.projects p {
+    margin-top: 20px;
+}
+.projects h2 {
+    margin-bottom: 30px;
+}
+/* Адаптация расположения блоков для небольших экранов. */
+@media (max-width: 768px) {
+    /* Общие отступы */
+    header {
+        padding: 25px 20px;
+        margin-bottom: 30px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    /* Ссылка в header больше не висит сбоку */
+    header a {
+        position: static;
+        display: inline-block;
+
+        margin-top: 25px;
+
+        transform: none;
+
+        padding: 10px 14px;
+        font-size: 10px;
+    }
+
+    header a:hover {
+        transform: translate(2px, 2px);
+    }
+
+    .nav_arr {
+        width: 14px;
+        height: 14px;
+    }
+
+    /* Описание */
+    .desc__container {
+        width: 80%;
+        margin: 30px 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    /* Интересы */
+    .hobbies__container {
+        width: 80%;
+        margin: 30px 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .hobbies__container img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Проекты */
+    .projects {
+        width: 100%;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .projects li {
+        width: 80%;
+        box-sizing: border-box;
+
+        margin-bottom: 30px;
+        padding: 25px 20px;
+    }
+
+    .projects img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Футер */
+    footer {
+        padding: 30px 20px;
+    }
+
+    footer form label {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    footer input[type="text"],
+    footer input[type="email"],
+    footer textarea {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+/* Кнопки страницы и эффект при наведении. */
+button {
+    transform: translateY(-50%);
+    padding: 12px 18px;
+    color: rgb(20, 255, 59);
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.45);
+    border: 2px solid rgb(20, 255, 59);
+    box-shadow: 4px 4px 0px black;
+    font-family: "Press Start 2P", system-ui;
+    margin-bottom: 20px;
+}
+button:hover {
+    color: black;
+    background-color: rgb(20, 255, 59);
+    box-shadow: 2px 2px 0px black;
+    transform: translateY(-50%) translate(2px, 2px);
+}

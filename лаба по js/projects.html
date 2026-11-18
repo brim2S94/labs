@@ -1,0 +1,60 @@
+<!-- Страница с примерами проектов. -->
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="reset.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&family=Rubik+Broken+Fax&display=swap"
+            rel="stylesheet"
+        />
+        <title>Мои проекты</title>
+    </head>
+
+    <body>
+        <!-- Заголовок и ссылка на главную страницу. -->
+        <header class="container">
+            <h1>Мои проекты</h1>
+            <a href="./index.html"
+                >На главную
+                <img src="./images/icons/next-svgrepo-com.svg" alt="arrow" class="nav_arr"
+            /></a>
+        </header>
+        <!-- Список проектов с изображениями и описаниями. -->
+        <ul class="projects">
+            <li class="container">
+                <h2>Проект 1</h2>
+                <img src="images/9f94f241fed581ab5885cf58efc729cb.jpg" alt="Проект 1" width="200" />
+                <p>Этот проект был создан фанатами KMFDM</p>
+            </li>
+            <li class="container">
+                <h2>Проект 2</h2>
+                <img src="images/4a1b907c0726ac5fb35061a017d49df4.jpg" alt="Проект 2" width="200" />
+                <p>Секретная разработка феи-крёстной</p>
+            </li>
+            <li class="container">
+                <h2>Проект 3</h2>
+                <img src="images/ae161b1b63ee40d1fcc4bcbce491bbae.jpg" alt="Проект 3" width="200" />
+                <p>Странный кот</p>
+            </li>
+        </ul>
+        <!-- Форма обратной связи. -->
+        <footer class="container">
+            <h2>Связаться со мной</h2>
+
+            <form action="/send-message.php" method="post">
+                <label>Имя: <input type="text" name="name" required /></label><br />
+
+                <label>Email: <input type="email" name="email" required /></label><br />
+
+                <label>Сообщение: <textarea name="message" rows="5"></textarea></label><br />
+
+                <input type="submit" value="Отправить" />
+            </form>
+        </footer>
+    </body>
+</html>
